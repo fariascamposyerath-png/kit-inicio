@@ -1,0 +1,18 @@
+name: KitInicio
+version: 1.0
+main: com.alberto.kitinicio.KitInicioPlugin
+api-version: '1.21'
+description: Da un kit de inicio (espada, pan y antorchas) solo la primera vez que un jugador entra.
+author: Alberto
+
+commands:
+  kitinicio:
+    description: Administra el plugin KitInicio.
+    usage: /kitinicio reload
+    permission: kitinicio.admin
+    permission-message: No tienes permiso para usar este comando.
+
+permissions:
+  kitinicio.admin:
+    description: Permite recargar la configuración con /kitinicio reload.
+    default: op

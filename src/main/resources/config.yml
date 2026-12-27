@@ -1,0 +1,30 @@
+# ============================================================
+#  KitInicio — configuración
+#  Edita el kit aquí y recarga con: /kitinicio reload
+#  Códigos de color con &: &a verde, &b celeste, &e amarillo,
+#  &c rojo, &d rosa, &l negrita, &o cursiva, &r reiniciar.
+#  %jugador% se reemplaza por el nombre del jugador.
+# ============================================================
+
+# Si es true, se da el kit la primera vez que un jugador entra.
+# Si es false, no se da nada (útil para apagarlo sin quitar el plugin).
+dar-kit-primera-vez: true
+
+# El kit: una línea por objeto, formato MATERIAL:cantidad
+# Cantidad entre 1 y 64. Si escribes mal un material, el plugin
+# avisa en la consola y salta ese objeto, sin romperse.
+# Materiales válidos: los de Minecraft, en mayúsculas con guion bajo,
+# por ejemplo IRON_SWORD, BREAD, TORCH, COOKED_BEEF, SHIELD.
+kit:
+  - "IRON_SWORD:1"
+  - "BREAD:8"
+  - "TORCH:16"
+
+# Mensaje que recibe el jugador cuando le dan el kit.
+mensaje-kit: "&a¡Bienvenido por primera vez, &l%jugador%&r&a! &eAquí tienes tu kit de inicio."
+
+# Confirmación de recarga.
+mensaje-reload: "&aConfiguración de KitInicio recargada."
+
+# Uso correcto del comando.
+mensaje-uso: "&cUso: /kitinicio reload"
